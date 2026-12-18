@@ -1,8 +1,2 @@
-klarna_cards.json
-wallet_links.html
-*.key.json
-service-account*.json
-formats.json
-__pycache__/
-skip.json
-.serena/
+# I file JSON contengono i numeri delle tue carte: non vanno mai su GitHub.
+*.json

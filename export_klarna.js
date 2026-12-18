@@ -5,7 +5,7 @@
 // list goes from Klarna straight into a file in your Downloads folder.
 (async () => {
   // Klarna keeps the market (BE, NL, …) and the session token in localStorage.
-  const market = (localStorage.getItem('safe-storage/v1/@klapp-traits/analytics-client/user-attributes/market') || 'BE')
+  const market = (localStorage.getItem('safe-storage/v1/@klapp-traits/analytics-client/user-attributes/market') || 'IT')
     .split(';;').pop().toLowerCase();
   let token = localStorage.getItem('@KLAPP:signIn:accessToken');
   if (!token) throw new Error('Not logged in: log in at app.klarna.com first.');
